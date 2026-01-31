@@ -1,0 +1,121 @@
+body {
+  background: linear-gradient(135deg, pink, #ffb6c1);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* CARD */
+.card {
+  background: #fff0f6;
+  padding: 30px;
+  border-radius: 20px;
+  width: 360px;
+  max-width: 95%;
+  margin: 40px auto;
+  box-shadow: 0 0 25px hotpink;
+  animation: openLetter 1.2s ease-out;
+}
+
+@keyframes openLetter {
+  from {
+    transform: scaleY(0.2);
+    opacity: 0;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  color: hotpink;
+}
+
+p {
+  font-size: 16px;
+}
+
+/* VIDEO */
+video,
+#panda {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px hotpink;
+  margin: 15px 0;
+  animation: pandaBounce 2s infinite;
+}
+
+@keyframes pandaBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* IMAGE */
+.love-img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 15px;
+  margin-top: 15px;
+  box-shadow: 0 0 15px pink;
+}
+
+/* ROSES */
+.roses {
+  font-size: 26px;
+  margin: 10px 0;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 22px;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  font-size: 17px;
+  cursor: pointer;
+  background: hotpink;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+
+  .card {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  button {
+    width: 90%;
+    font-size: 18px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
